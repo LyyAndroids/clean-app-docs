@@ -1,59 +1,105 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+
+<html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Terms of Service | SweepDeck</title>
-  <link rel="stylesheet" href="../styles.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>SweepDeck 使用条款 | Terms of Service</title>
+<style>
+:root {color-scheme:light;--ink:#192f37;--sub:#425963;--green:#06665d;--line:#d6e2e2}
+* {box-sizing:border-box}
+body {margin:0;font:1rem/1.75 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink);background:#fcfdfd;overflow-wrap:anywhere}
+header {border-top:5px solid var(--green);border-bottom:1px solid var(--line)}
+header nav,main {width:min(100% - 2.25rem,46rem);margin-inline:auto}
+header nav,footer {display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.15rem;padding:1rem 0}
+header nav strong {margin-right:auto;color:var(--green);font-size:1.15rem}
+a {color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:focus-visible {outline:2px solid var(--green);outline-offset:.25rem}
+article {padding:2.4rem 0 1.25rem}
+article + article {border-top:3px solid var(--green)}
+h1,article>h2 {font-size:clamp(1.85rem,5vw,2.8rem);line-height:1.22;margin:0;letter-spacing:-.025em}
+h2,h3 {font-size:1.33rem;line-height:1.4;margin:0}
+.meta {color:var(--sub);font-size:.925rem}
+p {margin:.8rem 0}
+article>nav {display:flex;flex-wrap:wrap;gap:.35rem 1.2rem;background:#e8f5f1;border-left:3px solid var(--green);padding:.85rem 1rem;margin:1.35rem 0}
+section {border-top:1px solid var(--line);margin:1.5rem 0;padding-top:1.3rem}
+section p {margin:.85rem 0}
+footer {border-top:1px solid var(--line);justify-content:space-between}
+@media print {header,nav,footer {display:none} article+article {break-before:page} h2,h3 {break-after:avoid}}
+</style>
 </head>
 <body>
-  <header class="masthead">
-    <div class="frame"><a class="brand" href="../" aria-label="SweepDeck home">SweepDeck</a></div>
-  </header>
-  <main class="frame policy">
-    <article>
-      <header class="document-heading">
-        <h1>Terms of Service</h1>
-        <p class="effective-date">Effective [Month Day, Year]</p>
-        <p>These Terms of Service apply to your use of the SweepDeck Android app, provided by [full legal name of the app operator]. Please read these terms before using the app. For details about how we handle information, see our <a href="../privacy/">Privacy Policy</a>.</p>
-      </header>
-      <nav class="contents" aria-label="On this page">
-        <a href="#scope">App features</a>
-        <a href="#files">Cleanup and compression</a>
-        <a href="#network">Speed tests</a>
-        <a href="#use">Acceptable use</a>
-        <a href="#availability">Updates and availability</a>
-        <a href="#contact">Contact and disputes</a>
-      </nav>
-      <section id="scope">
-        <h2>App features</h2>
-        <p>SweepDeck offers file scanning and cleanup, duplicate file detection, photo and video compression, app usage statistics, and network speed tests. Feature availability depends on your Android version, device settings, and the permissions you grant.</p>
-        <!-- If the release includes purchases or subscriptions, add the applicable billing, renewal, cancellation, and refund terms here. -->
-      </section>
-      <section id="files">
-        <h2>File cleanup and compression</h2>
-        <p><strong>Cleanup may permanently delete the files you select and confirm.</strong> Review your selection and back up important files before confirming. Scan results and suggested groups help you review files and decide which ones to keep.</p>
-        <p>Compression creates a separate copy. You can review it before deciding what to do with the original file.</p>
-      </section>
-      <section id="network">
-        <h2>Network speed tests</h2>
-        <p>Speed tests send and receive data. If you run a test on a mobile network, that traffic may count against your data plan. Results vary with your device, network conditions, and the test server.</p>
-      </section>
-      <section id="use">
-        <h2>Acceptable use</h2>
-        <p>Follow applicable laws and use SweepDeck only with devices and files you are authorized to manage. Do not use the app to access, modify, or delete someone else’s data without permission.</p>
-      </section>
-      <section id="availability">
-        <h2>Updates and feature availability</h2>
-        <p>System permissions, device restrictions, and the availability of third-party services may affect some features. We post revised terms and their effective dates on this page. [Describe how you notify users about material changes.]</p>
-      </section>
-      <section id="contact">
-        <h2>Contact and dispute resolution</h2>
-        <p>If you have questions about these terms or the app, contact us at [support email].</p>
-        <p>[Add the applicable law and dispute resolution terms for your business and release markets, taking into account users’ statutory rights.]</p>
-      </section>
-    </article>
-    <footer class="document-footer"><a href="../">Back to home</a><a href="../privacy/">Privacy Policy <span aria-hidden="true">→</span></a></footer>
-  </main>
+<header><nav aria-label="Language"><strong>SweepDeck</strong><a href="#zh" lang="zh-CN">简体中文</a><a href="#en" lang="en">English</a></nav></header>
+<main>
+<article id="zh" lang="zh-CN">
+<h1>SweepDeck 使用条款</h1>
+<p class="meta">修订于 2026 年 12 月 21 日。本版本自发布之日起生效。</p>
+<p>本条款适用于 SweepDeck Android 应用（软件包 com.lyy.clean）。使用前，请特别阅读下文有关删除、压缩副本和网络流量的说明。</p>
+<p><a href="../privacy/index.html#zh">隐私政策</a></p>
+<nav aria-label="本页目录"><a href="#zh-scope">使用 SweepDeck</a> <a href="#zh-files">清理、删除与压缩</a> <a href="#zh-device">桌面、应用检查与提醒</a> <a href="#zh-network">网络服务与费用</a> <a href="#zh-rights">停止使用、变更及争议</a><a href="#zh-contact">联系我们</a></nav>
+
+<section id="zh-scope"><h2>使用 SweepDeck</h2>
+<p>您可以在自己拥有或获准管理的 Android 设备上安装和使用 SweepDeck，进行文件清理、媒体压缩、应用与设备管理、测速，或将其设为主屏幕。核心工具无需注册账号。应用的可用功能取决于 Android 版本、设备厂商限制及您授予的权限。</p>
+<p>本条款授予您使用应用的非独占许可。您保留对自己文件的权利。请尊重他人的文件、隐私和知识产权，并仅对有权管理的内容执行扫描、分享、删除或卸载。第三方开源组件及数据集按各自的许可提供。</p>
+</section>
+
+<section id="zh-files"><h2>清理、删除与压缩</h2>
+<p><strong>确认删除前请检查每一项。</strong>大文件、重复文件、相似照片及清理建议均供您筛选。两张相似照片可能各有保留价值。请核对文件名、预览、位置和勾选数量，并先备份重要内容。确认后，所选文件可能被永久删除。取消进行中的批量任务只会停止后续处理，已经完成的删除不会撤销。</p>
+<p><strong>压缩会创建独立副本。</strong>画质、分辨率、声音或元数据可能与原文件不同。请打开副本确认效果，再决定是否另行删除原文件。生成副本需要额外空间。清除应用数据或卸载前，请先把想保留的副本保存到应用以外的位置。</p>
+</section>
+
+<section id="zh-device"><h2>桌面、应用检查与提醒</h2>
+<p>更换默认桌面需要您在 Android 中选择。您可随时在系统的“默认应用”中改回原桌面。移动桌面图标与卸载应用是不同操作。请求卸载会打开 Android 的确认流程，卸载可能移除该应用保存在本机的数据。</p>
+<p>安全检查仅比对 Android 允许查看的应用与已知 Echap 指标。命中项需要结合应用来源和用途判断。未发现匹配也无法保证设备安全。内存、存储和电池读数来自系统，可能随时变化。提醒受系统通知权限和后台调度影响。</p>
+</section>
+
+<section id="zh-network"><h2>网络服务与费用</h2>
+<p>测速会实际消耗流量。完成一次测速通常下载 8 MiB、上传 8 MiB，另有连接开销。网络运营商可能按您的套餐收费。结果反映当次设备、网络和服务器之间的连接情况。使用自定义服务器时，请选用您信任且有权测试的地址。</p>
+<p>部分版本展示广告。打开广告、第三方网页或应用商店后，外部服务的条款适用于您在那里进行的操作。</p>
+</section>
+
+<section id="zh-rights"><h2>停止使用、变更及争议</h2>
+<p>您可以随时停用相关功能或卸载应用。需要保留压缩副本时，请先导出。服务可能因 Android 更新、设备兼容性或第三方服务中断而发生变化。修订后的条款及生效日期会刊载于本页，法律要求另行通知或征得同意时，我们将按要求办理。</p>
+<p>双方依适用法律承担责任。您享有的法定消费者权利、救济和依法不得限制的赔偿责任不受本条款影响。如有争议，您可以联系我们协商，也可以依法向有权处理的消费者保护机构投诉或向有管辖权的法院起诉。</p>
+</section>
+
+<section id="zh-contact"><h2>联系我们</h2><p>如有疑问或希望行使隐私权利，请在下载 SweepDeck 的应用商店中打开应用详情页，使用该页列出的开发者联系方式。请注明应用名称和您需要的帮助。</p></section>
+<footer><a href="#zh">返回页首</a><a href="#en">English</a><a href="../privacy/index.html#zh">隐私政策</a></footer></article>
+<article id="en" lang="en">
+<h2>SweepDeck Terms of Service</h2>
+<p class="meta">Revised December 21, 2026. This version takes effect when published.</p>
+<p>These terms apply to the SweepDeck Android app (package com.lyy.clean). Before using the tools, please review the sections on deletion, compressed copies and network usage.</p>
+<p><a href="../privacy/index.html#en">Privacy Policy</a></p>
+<nav aria-label="Contents"><a href="#en-scope">Using SweepDeck</a> <a href="#en-files">Cleanup, deletion and compression</a> <a href="#en-device">Home screen, app checks and reminders</a> <a href="#en-network">Network services and costs</a> <a href="#en-rights">Ending use, changes and disputes</a><a href="#en-contact">Contact</a></nav>
+
+<section id="en-scope"><h3>Using SweepDeck</h3>
+<p>You may install and use SweepDeck on Android devices you own or are authorized to manage. Its tools include file cleanup, media compression, app and device management, speed tests and an optional home screen. The core tools require no SweepDeck account. Available functions depend on your Android version, device restrictions and permissions.</p>
+<p>These terms give you a non-exclusive license to use the app. You retain your rights to your files. Respect others’ files, privacy and intellectual property, and scan, share, delete or uninstall only what you are authorized to manage. Third-party open-source components and datasets are provided under their respective licenses.</p>
+</section>
+
+<section id="en-files"><h3>Cleanup, deletion and compression</h3>
+<p><strong>Review each selection before deleting. </strong>Large-file, duplicate, similar-photo and junk results are suggestions for your review. Two similar photos may both be worth keeping. Check names, previews, locations and the number selected, and back up important files first. Confirmed deletions can be permanent. Cancelling a batch stops further work. It cannot undo deletions already completed.</p>
+<p><strong>Compression creates a separate copy. </strong>Image quality, resolution, audio or metadata may differ from the original. Open the copy and check it before separately choosing to delete the original. Copies need additional storage. Save any copies you wish to keep outside the app before clearing its data or uninstalling.</p>
+</section>
+
+<section id="en-device"><h3>Home screen, app checks and reminders</h3>
+<p>You choose whether to make SweepDeck your default home app in Android and can switch back under Default apps. Moving a home screen icon and uninstalling an app are separate actions. An uninstall request opens Android’s confirmation flow and can remove data stored locally by that app.</p>
+<p>Security checks compare apps visible to Android against known Echap indicators. Consider the source and purpose of an app before acting on a match. A scan with no matches cannot establish that a device is safe. Memory, storage and battery readings come from Android and can change. Reminders depend on system notification permissions and background scheduling.</p>
+</section>
+
+<section id="en-network"><h3>Network services and costs</h3>
+<p>A completed speed test normally downloads 8 MiB and uploads 8 MiB, plus connection overhead. Your carrier may charge for this traffic under your data plan. Results reflect conditions between your device and the selected server at the time of testing. Choose a custom server you trust and are authorized to test.</p>
+<p>Some versions display ads. If you open an ad, a third-party page or an app store, that service’s terms apply to what you do there.</p>
+</section>
+
+<section id="en-rights"><h3>Ending use, changes and disputes</h3>
+<p>You can stop using a feature or uninstall SweepDeck at any time. Export compressed copies you want to keep first. Android updates, device compatibility and third-party outages may affect service availability. Revised terms and their effective date will appear on this page. We will provide additional notice or obtain agreement where the law requires it.</p>
+<p>Each party is responsible as provided by applicable law. These terms preserve statutory consumer rights, available remedies and liability that cannot lawfully be limited. You may contact us to resolve a dispute, complain to a competent consumer authority or bring a claim in a court with jurisdiction.</p>
+</section>
+
+<section id="en-contact"><h3>Contact</h3><p>For questions or privacy requests, open the SweepDeck listing in the store where you downloaded the app. Use the developer contact details shown there and include the app name and the help you need.</p></section>
+<footer><a href="#en">Back to top</a><a href="#zh">简体中文</a><a href="../privacy/index.html#en">Privacy Policy</a></footer></article>
+</main>
 </body>
 </html>
+
